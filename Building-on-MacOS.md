@@ -31,3 +31,14 @@ qmake .. BUILD_MODE=release PREFIX=/path/to/installation/folder
 make -j4
 make install
 ```
+
+Now let's test it:
+```
+c++ ../testbench/main.cpp -std=c++11 -g -o test
+lldb test
+command script import /path/to/installation/folder/OpenImageDebugger/oidwindow.app/Contents/MacOS/oid.py
+break set -f main.cpp -l 344
+run
+```
+
+As lldb hits the breakpoint, the `Open Image Debugger` window should open and you should be able to inspect the available symbols.
