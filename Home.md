@@ -1,3 +1,3 @@
 Welcome to the OpenImageDebugger wiki!
 
-[Building on MacOS](building_macos)
+[Building on MacOS](Building-on-MacOS)
